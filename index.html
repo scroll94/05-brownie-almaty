@@ -206,7 +206,7 @@ setTimeout(function(){els.forEach(function(e){if(e.getBoundingClientRect().top<i
 .pm-seg button.on{background:#DFE5EB;color:#0B0C10}
 .pm-btn{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(223,229,235,.1);font:600 12px/1 system-ui,sans-serif;display:inline-flex;align-items:center;gap:8px;background:#17181E;color:#DFE5EB!important;text-decoration:none;cursor:pointer}
 .pm-btn:hover{border-color:rgba(223,229,235,.4)}
-.pm-stage{flex:1;display:grid;place-items:center;min-height:0}
+.pm-stage{flex:1;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);place-items:center;min-height:0}
 .pm-frame{width:100%;height:100%;border-radius:16px;overflow:hidden;background:#fff;transition:width .45s cubic-bezier(.2,.8,.2,1),height .45s,border-radius .45s;box-shadow:0 40px 100px -30px rgba(0,0,0,.9)}
 .pm-frame.mob{width:390px;max-width:100%;height:min(844px,100%);border-radius:36px;border:8px solid #22242C}
 .pm-frame iframe{width:100%;height:100%;border:0;display:block}
