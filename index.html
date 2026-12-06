@@ -45,7 +45,7 @@ h2{font-size:clamp(36px,4.6vw,60px);line-height:1.02;color:var(--choc);margin:10
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 18px}
 .tabs button{border:1.5px solid var(--line);background:var(--paper);border-radius:999px;padding:10px 18px;font:600 14px Manrope;cursor:pointer;color:var(--mute)}
 .tabs button.on{background:var(--choc);border-color:var(--choc);color:#fff}
-.menu{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:start}
+.menu{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;align-items:start}.menu>*{min-width:0}
 .ml{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:8px 26px}
 .mi{display:flex;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px dashed var(--line)}.mi:last-child{border:0}
 .mi b{display:block}.mi small{color:var(--mute)}.mi .p{font:700 19px Fraunces;color:var(--choc);white-space:nowrap}
@@ -71,7 +71,7 @@ footer{padding:34px 0 110px;text-align:center;font-size:13px;color:var(--mute)}
  .hero .box:after{background:linear-gradient(0deg,rgba(43,26,17,.9) 10%,rgba(43,26,17,.35) 70%)}
  .strip{grid-template-columns:1fr 1fr;padding:0 14px}.vit{grid-template-columns:1fr 1fr;gap:12px}.menu,.cake,.visit{grid-template-columns:1fr}
  .cake img{min-height:240px}.cake .in{padding:28px 20px}.events,.reviews{grid-template-columns:1fr}section{padding:56px 0}}
-@media(max-width:520px){.nav .btn{display:none}.d div{padding:10px 12px}}
+@media(max-width:520px){.nav .btn{display:none}.d div{padding:10px 12px}.hero h1{font-size:38px}.hero p{font-size:16px}.hero .txt{padding:24px 20px}.strip{margin-top:14px;padding:0}.hero .box{min-height:520px}}
 </style>
 </head>
 <body>
